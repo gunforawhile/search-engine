@@ -1,7 +1,11 @@
 from exa_py import Exa
+from dotenv import load_dotenv
+import os
+
+load_dotenv()  # loads .env file
 
 #own API Key
-exa = Exa('2fea75c0-4367-4a33-bbfd-9cb9806d7bef')
+exa = Exa(api_key=os.getenv("EXA_API_KEY"))
 
 query = input("Search here: ")
 
