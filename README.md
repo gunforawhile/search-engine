@@ -224,7 +224,7 @@ It helps others discover the project and motivates future improvements.
 
 Computer Science Student | Software Engineering | AI | Cloud Computing
 
-GitHub: https://github.com/yourusername
+GitHub: https://github.com/gunforawhile
 
 ---
 
